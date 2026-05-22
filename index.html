@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Simple Café — A cozy neighborhood café serving artisan coffee, fresh baked goods, and wholesome meals. Visit us for a warm experience.">
+  <title>Simple Café — Welcome Home</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="Simple Café Home">
+        <span class="logo__icon">
+          <!-- Coffee cup SVG icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+            <line x1="6" x2="6" y1="2" y2="4"/>
+            <line x1="10" x2="10" y1="2" y2="4"/>
+            <line x1="14" x2="14" y1="2" y2="4"/>
+          </svg>
+        </span>
+        Simple Café
+      </a>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+
+      <!-- Navigation -->
+      <nav class="nav" id="nav" aria-hidden="true">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html" class="nav__link nav__link--active">Home</a></li>
+          <li class="nav__item"><a href="about.html" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="menu.html" class="nav__link">Menu</a></li>
+          <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero__grid">
+
+          <!-- Hero Text -->
+          <div class="hero__content fade-in">
+            <div class="hero__badge">
+              <span>☕</span> Freshly Brewed Daily
+            </div>
+            <h1 class="hero__title">
+              Where Every Cup<br>
+              Tells a <span>Story</span>
+            </h1>
+            <p class="hero__description">
+              Nestled in the heart of the neighborhood, Simple Café is your warm escape.
+              Artisan coffee, house-baked pastries, and meals made with love — served with a smile.
+            </p>
+            <div class="hero__cta-group">
+              <a href="menu.html" class="btn btn--primary">Explore Our Menu</a>
+              <a href="about.html" class="btn btn--outline">Our Story</a>
+            </div>
+          </div>
+
+          <!-- Hero Image -->
+          <div class="hero__image-wrapper fade-in">
+            <img
+              src="assets/images/hero_cafe.png"
+              alt="Cozy interior of Simple Café with warm natural sunlight and green plants"
+              class="hero__image"
+              loading="eager"
+            >
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED ITEMS SECTION ===== -->
+    <section class="section section--alt" id="featured">
+      <div class="container">
+
+        <div class="text-center fade-in">
+          <span class="section-label">Fan Favourites</span>
+          <h2 class="section-title">Popular Food & Drinks</h2>
+          <p class="section-subtitle">
+            Our community's most loved picks — crafted with care and the finest ingredients.
+          </p>
+        </div>
+
+        <div class="featured__grid stagger">
+
+          <!-- Card 1: Avocado Toast -->
+          <article class="featured-card" id="featured-avocado">
+            <div class="featured-card__image-wrapper">
+              <img
+                src="assets/images/avocado_toast.png"
+                alt="Artisanal avocado toast with poached egg on sourdough"
+                class="featured-card__image"
+                loading="lazy"
+              >
+              <span class="featured-card__tag">Bestseller</span>
+            </div>
+            <div class="featured-card__body">
+              <h3 class="featured-card__title">Avocado Toast</h3>
+              <p class="featured-card__desc">Smashed avocado, poached egg, chili flakes & microgreens on rustic sourdough.</p>
+              <span class="featured-card__price">$12.50</span>
+            </div>
+          </article>
+
+          <!-- Card 2: Cold Brew -->
+          <article class="featured-card" id="featured-coldbrew">
+            <div class="featured-card__image-wrapper">
+              <img
+                src="assets/images/cold_brew.png"
+                alt="Glass of nitro cold brew coffee with cream"
+                class="featured-card__image"
+                loading="lazy"
+              >
+              <span class="featured-card__tag">Refreshing</span>
+            </div>
+            <div class="featured-card__body">
+              <h3 class="featured-card__title">Nitro Cold Brew</h3>
+              <p class="featured-card__desc">Smooth, nitrogen-infused cold brew with a creamy cascade. Bold yet silky.</p>
+              <span class="featured-card__price">$6.00</span>
+            </div>
+          </article>
+
+          <!-- Card 3: Cardamom Bun (using Unsplash as image gen quota exhausted) -->
+          <article class="featured-card" id="featured-bun">
+            <div class="featured-card__image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1509365390695-33aee754301f?w=600&h=400&fit=crop&q=80"
+                alt="Freshly baked cinnamon cardamom bun"
+                class="featured-card__image"
+                loading="lazy"
+              >
+              <span class="featured-card__tag">House Baked</span>
+            </div>
+            <div class="featured-card__body">
+              <h3 class="featured-card__title">Cardamom Bun</h3>
+              <p class="featured-card__desc">Our signature hand-twisted bun, fragrant with cardamom and topped with pearl sugar.</p>
+              <span class="featured-card__price">$5.50</span>
+            </div>
+          </article>
+
+          <!-- Card 4: Garden Panini -->
+          <article class="featured-card" id="featured-panini">
+            <div class="featured-card__image-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600&h=400&fit=crop&q=80"
+                alt="Gourmet grilled panini with mozzarella and pesto"
+                class="featured-card__image"
+                loading="lazy"
+              >
+              <span class="featured-card__tag">Lunch Pick</span>
+            </div>
+            <div class="featured-card__body">
+              <h3 class="featured-card__title">Garden Panini</h3>
+              <p class="featured-card__desc">Grilled sourdough pressed with pesto, mozzarella, roasted peppers & arugula.</p>
+              <span class="featured-card__price">$13.00</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer__grid">
+
+        <!-- Brand Column -->
+        <div class="footer__brand">
+          <a href="index.html" class="logo" aria-label="Simple Café Home">
+            <span class="logo__icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                <line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/>
+              </svg>
+            </span>
+            Simple Café
+          </a>
+          <p>A cozy neighborhood café committed to serving the finest artisan coffee, fresh baked goods, and wholesome meals. Come for the coffee, stay for the community.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer__heading">Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h4 class="footer__heading">Get In Touch</h4>
+          <div class="footer__contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>123 Brew Street, Coffee Town,<br>CT 06001</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>(555) 123-4567</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>hello@simplecafe.com</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2026 Simple Café. All rights reserved.</p>
+        <div class="footer__socials">
+          <!-- Facebook -->
+          <a href="#" class="footer__social-link" aria-label="Facebook" id="social-facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <!-- Instagram -->
+          <a href="#" class="footer__social-link" aria-label="Instagram" id="social-instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <!-- Twitter / X -->
+          <a href="#" class="footer__social-link" aria-label="Twitter" id="social-twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn the story behind Simple Café — our journey, values, and commitment to quality, community, and sustainability.">
+  <title>About Us — Simple Café</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="Simple Café Home">
+        <span class="logo__icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+            <line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/>
+          </svg>
+        </span>
+        Simple Café
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+      <nav class="nav" id="nav" aria-hidden="true">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+          <li class="nav__item"><a href="about.html" class="nav__link nav__link--active">About</a></li>
+          <li class="nav__item"><a href="menu.html" class="nav__link">Menu</a></li>
+          <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main>
+
+    <!-- ===== PAGE HERO BANNER ===== -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label">Who We Are</span>
+        <h1 class="page-hero__title">Our Story</h1>
+        <p class="page-hero__subtitle">From a single espresso machine and a dream, to the neighborhood's favorite gathering place.</p>
+      </div>
+    </section>
+
+    <!-- ===== OUR STORY SECTION ===== -->
+    <section class="section" id="story">
+      <div class="container">
+        <div class="story__grid">
+
+          <!-- Story Image -->
+          <div class="fade-in">
+            <img
+              src="assets/images/hero_cafe.png"
+              alt="The warm interior of Simple Café"
+              class="story__image"
+              loading="lazy"
+            >
+          </div>
+
+          <!-- Story Text -->
+          <div class="story__content fade-in">
+            <span class="section-label">Est. 2018</span>
+            <h2 class="section-title">A Passion Brewed Over Time</h2>
+            <p>
+              It started with a simple idea: create a place where people could slow down, savour a perfectly crafted cup of coffee, and connect with their neighbours. In the spring of 2018, founders Maya and Liam opened the doors to a tiny 8-seat café on a quiet corner of Brew Street.
+            </p>
+            <p>
+              What began as a weekend pop-up quickly grew into a beloved daily ritual for the community. Maya's hand-roasted beans — sourced directly from small farms in Colombia, Ethiopia, and Guatemala — became legendary. Liam's naturally-leavened sourdough and seasonal pastries had people queuing before sunrise.
+            </p>
+            <p>
+              Today, Simple Café has grown, but our soul remains the same. Every cup is still brewed with intention, every pastry baked from scratch at dawn, and every guest greeted like an old friend. We believe the best things in life are, well, simple.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== OUR VALUES SECTION ===== -->
+    <section class="section section--alt" id="values">
+      <div class="container">
+
+        <div class="text-center fade-in">
+          <span class="section-label">What We Believe</span>
+          <h2 class="section-title">Our Core Values</h2>
+          <p class="section-subtitle">Three pillars that guide every decision we make, from bean to cup.</p>
+        </div>
+
+        <div class="values__grid stagger">
+
+          <!-- Value 1: Quality Ingredients -->
+          <div class="value-card" id="value-quality">
+            <div class="value-card__icon">
+              <!-- Leaf/Plant icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.9C15.5 4.9 17 3.5 19 2c1 2 2 4.5 2 8 0 5.5-4.78 10-10 10Z"/>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+              </svg>
+            </div>
+            <h3 class="value-card__title">Quality Ingredients</h3>
+            <p class="value-card__desc">
+              We source only the freshest seasonal produce, single-origin beans, and organic dairy. Every ingredient is chosen with care to ensure your experience is exceptional.
+            </p>
+          </div>
+
+          <!-- Value 2: Community First -->
+          <div class="value-card" id="value-community">
+            <div class="value-card__icon">
+              <!-- Heart/People icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+              </svg>
+            </div>
+            <h3 class="value-card__title">Community First</h3>
+            <p class="value-card__desc">
+              More than a café — we're a living room for the neighbourhood. From open mic nights to local art shows, we're dedicated to fostering real connections.
+            </p>
+          </div>
+
+          <!-- Value 3: Sustainability -->
+          <div class="value-card" id="value-sustainability">
+            <div class="value-card__icon">
+              <!-- Recycle/Globe icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+                <path d="M2 12h20"/>
+              </svg>
+            </div>
+            <h3 class="value-card__title">Sustainability</h3>
+            <p class="value-card__desc">
+              From compostable cups to carbon-neutral shipping for our beans, we're committed to leaving the planet better than we found it. Zero waste is our north star.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="logo" aria-label="Simple Café Home">
+            <span class="logo__icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                <line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/>
+              </svg>
+            </span>
+            Simple Café
+          </a>
+          <p>A cozy neighborhood café committed to serving the finest artisan coffee, fresh baked goods, and wholesome meals. Come for the coffee, stay for the community.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Get In Touch</h4>
+          <div class="footer__contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>123 Brew Street, Coffee Town,<br>CT 06001</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>(555) 123-4567</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>hello@simplecafe.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2026 Simple Café. All rights reserved.</p>
+        <div class="footer__socials">
+          <a href="#" class="footer__social-link" aria-label="Facebook" id="social-facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Instagram" id="social-instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Twitter" id="social-twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

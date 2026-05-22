@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the Simple Café menu — artisan breakfasts, hearty lunches, specialty drinks, and freshly baked desserts. Something delicious for every craving.">
+  <title>Our Menu — Simple Café</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="Simple Café Home">
+        <span class="logo__icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+            <line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/>
+          </svg>
+        </span>
+        Simple Café
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+      <nav class="nav" id="nav" aria-hidden="true">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+          <li class="nav__item"><a href="about.html" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="menu.html" class="nav__link nav__link--active">Menu</a></li>
+          <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main>
+
+    <!-- ===== PAGE HERO BANNER ===== -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label">Crafted With Love</span>
+        <h1 class="page-hero__title">Our Menu</h1>
+        <p class="page-hero__subtitle">From sunrise breakfasts to afternoon treats — every dish is made fresh, from scratch, with the finest ingredients.</p>
+      </div>
+    </section>
+
+    <!-- ===== MENU CONTENT ===== -->
+    <section class="section" id="menu-content">
+      <div class="container">
+
+        <!-- ── BREAKFAST ── -->
+        <div class="menu-category fade-in" id="breakfast">
+          <div class="menu-category__header">
+            <div class="menu-category__icon">
+              <!-- Sunrise icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v8"/><path d="m4.93 10.93 1.41 1.41"/><path d="M2 18h2"/><path d="M20 18h2"/><path d="m19.07 10.93-1.41 1.41"/><path d="M22 22H2"/><path d="m8 6 4-4 4 4"/><path d="M16 18a4 4 0 0 0-8 0"/>
+              </svg>
+            </div>
+            <h2 class="menu-category__title">Breakfast</h2>
+          </div>
+          <div class="menu-items stagger">
+            <div class="menu-item" id="menu-avocado-toast">
+              <div class="menu-item__info">
+                <h3 class="menu-item__name">Avocado Toast</h3>
+                <p class="menu-item__desc">Smashed avocado, poached egg, chili flakes & microgreens on rustic sourdough.</p>
+                <span class="menu-item__tag">🌱 Vegetarian</span>
+              </div>
+              <span class="menu-item__price">$12.50</span>
+            </div>
+            <div class="menu-item" id="menu-granola-bowl">
+              <div class="menu-item__info">
+                <h3 class="menu-item__name">Acai Granola Bowl</h3>
+                <p class="menu-item__desc">House-made granola, acai blend, fresh berries, banana, chia seeds & honey drizzle.</p>
+                <span class="menu-item__tag">⭐ Recommended</span>
+              </div>
+              <span class="menu-item__price">$11.00</span>
+            </div>
+            <div class="menu-item" id="menu-eggs-benedict">
+              <div class="menu-item__info">
+                <h3 class="menu-item__name">Classic Eggs Benedict</h3>
+                <p class="menu-item__desc">Poached eggs, smoked ham, house hollandaise on toasted English muffins.</p>
+              </div>
+              <span class="menu-item__price">$14.00</span>
+            </div>
+            <div class="menu-item" id="menu-french-toast">
+              <div class="menu-item__info">
+                <h3 class="menu-item__name">Brioche French Toast</h3>
+                <p class="menu-item__desc">Thick-cut brioche, maple syrup, mixed berries, whipped cream & cinnamon dust.</p>
+              </div>
+              <span class="menu-item__price">$13.50</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── LUNCH ── -->
+        <div class="menu-category fade-in" id="lunch">
+          <div class="menu-category__header">
+            <div class="menu-category__icon">
+              <!-- Utensils icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
+              </svg>
+            </div>
+            <h2 class="menu-category__title">Lunch</h2>
+          </div>
+          <div class="menu-items stagger">
+            <div class="menu-item" id="menu-garden-panini">
+              <div class="menu-item__info">
+                <h3 class="menu-item__name">Garden Panini</h3>
+                <p class="menu-item__desc">Grilled sourdough, pesto, mozzarella, roasted peppers & fresh arugula.</p>
+                <span class="menu-item__tag">⭐ Recommended</span>
+              </div>
+              <span class="menu-item__price">$13.00</span>
+            </div>
+            <div class="menu-item" id="menu-harvest-bowl">
+              <div class="menu-item__info">
+                <h3 class="menu-item__name">Harvest Grain Bowl</h3>
+                <p class="menu-item__desc">Quinoa, roasted sweet potato, kale, chickpeas, avocado & tahini dressing.</p>
+                <span class="menu-item__tag">🌱 Vegan</span>
+              </div>
+              <span class="menu-item__price">$14.50</span>
+            </div>
+            <div class="menu-item" id="menu-chicken-wrap">
+              <div class="menu-item__info">
+                <h3 class="menu-item__name">Grilled Chicken Wrap</h3>
+                <p class="menu-item__desc">Herb-marinated chicken, mixed greens, tomatoes, feta & house vinaigrette in a spinach tortilla.</p>
+              </div>
+              <span class="menu-item__price">$13.50</span>
+            </div>
+            <div class="menu-item" id="menu-soup">
+              <div class="menu-item__info">
+                <h3 class="menu-item__name">Soup of the Day</h3>
+                <p class="menu-item__desc">Daily rotating seasonal soup served with artisan bread. Ask your server for today's pick!</p>
+              </div>
+              <span class="menu-item__price">$8.50</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── DRINKS & DESSERTS ── -->
+        <div class="menu-category fade-in" id="drinks-desserts">
+          <div class="menu-category__header">
+            <div class="menu-category__icon">
+              <!-- Coffee cup icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                <line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/>
+              </svg>
+            </div>
+            <h2 class="menu-category__title">Drinks & Desserts</h2>
+          </div>
+          <div class="menu-items stagger">
+            <div class="menu-item" id="menu-nitro-coldbrew">
+              <div class="menu-item__info">
+                <h3 class="menu-item__name">Nitro Cold Brew</h3>
+                <p class="menu-item__desc">Smooth, nitrogen-infused cold brew with a creamy cascade. Bold yet silky.</p>
+                <span class="menu-item__tag">⭐ Recommended</span>
+              </div>
+              <span class="menu-item__price">$6.00</span>
+            </div>
+            <div class="menu-item" id="menu-oat-latte">
+              <div class="menu-item__info">
+                <h3 class="menu-item__name">Oat Milk Latte</h3>
+                <p class="menu-item__desc">Double-shot espresso with creamy oat milk and optional vanilla or lavender syrup.</p>
+              </div>
+              <span class="menu-item__price">$5.50</span>
+            </div>
+            <div class="menu-item" id="menu-matcha">
+              <div class="menu-item__info">
+                <h3 class="menu-item__name">Ceremonial Matcha</h3>
+                <p class="menu-item__desc">Premium Japanese matcha whisked with your choice of milk. Served hot or iced.</p>
+                <span class="menu-item__tag">🍵 Caffeine</span>
+              </div>
+              <span class="menu-item__price">$6.50</span>
+            </div>
+            <div class="menu-item" id="menu-cardamom-bun">
+              <div class="menu-item__info">
+                <h3 class="menu-item__name">Cardamom Bun</h3>
+                <p class="menu-item__desc">Hand-twisted, fragrant with cardamom, topped with pearl sugar. Baked fresh daily.</p>
+              </div>
+              <span class="menu-item__price">$5.50</span>
+            </div>
+            <div class="menu-item" id="menu-brownie">
+              <div class="menu-item__info">
+                <h3 class="menu-item__name">Dark Chocolate Brownie</h3>
+                <p class="menu-item__desc">Rich, fudgy, single-origin dark chocolate brownie with a crackly crust. Served warm.</p>
+              </div>
+              <span class="menu-item__price">$6.00</span>
+            </div>
+            <div class="menu-item" id="menu-fresh-juice">
+              <div class="menu-item__info">
+                <h3 class="menu-item__name">Fresh Pressed Juice</h3>
+                <p class="menu-item__desc">Choose from: Orange · Apple-Ginger · Green Detox (spinach, celery, lemon, apple).</p>
+                <span class="menu-item__tag">🌱 Vegan</span>
+              </div>
+              <span class="menu-item__price">$7.00</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="logo" aria-label="Simple Café Home">
+            <span class="logo__icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                <line x1="6" x2="6" y1="2" y2="4"/><line x1="10" x2="10" y1="2" y2="4"/><line x1="14" x2="14" y1="2" y2="4"/>
+              </svg>
+            </span>
+            Simple Café
+          </a>
+          <p>A cozy neighborhood café committed to serving the finest artisan coffee, fresh baked goods, and wholesome meals. Come for the coffee, stay for the community.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Get In Touch</h4>
+          <div class="footer__contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>123 Brew Street, Coffee Town,<br>CT 06001</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>(555) 123-4567</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>hello@simplecafe.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2026 Simple Café. All rights reserved.</p>
+        <div class="footer__socials">
+          <a href="#" class="footer__social-link" aria-label="Facebook" id="social-facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Instagram" id="social-instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Twitter" id="social-twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
